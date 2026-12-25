@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-24 01:17:22,http://cdn5.163189.xyz/163189/rthk33
+2026-12-26 01:19:27,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -8,8 +8,6 @@ CCTV-1,http://go.kdsvip.top/ysp/cctv1
 CCTV-1,http://go.kdsvip.top/ysp/cctv1
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2
 CCTV-2,http://go.kdsvip.top/ysp/cctv2
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4
 CCTV-4,http://go.kdsvip.top/ysp/cctv4
@@ -17,11 +15,13 @@ CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
 CCTV-6,http://go.kdsvip.top/ysp/cctv6
 CCTV-7,http://go.kdsvip.top/ysp/cctv7
 CCTV-8,http://go.kdsvip.top/ysp/cctv8
+CCTV-11,http://go.kdsvip.top/ysp/cctv11
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12
 CCTV-12,http://go.kdsvip.top/ysp/cctv12
 CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
 CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14
+CCTV-14,http://go.kdsvip.top/ysp/cctv14
 CCTV-15,http://go.kdsvip.top/ysp/cctv15
 CCTV-16,http://cdn5.163189.xyz/163189/cctv16
 CCTV-16,http://go.kdsvip.top/ysp/cctv16
@@ -31,8 +31,6 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
 北京卫视,http://go.kdsvip.top/ysp/bjws
 湖北卫视,http://go.kdsvip.top/ysp/hubws
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws
@@ -69,10 +67,13 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 ☘️上海频道,#genre#
 
 🌊港·澳·台,#genre#
+翡翠台,http://cdn5.163189.xyz/163189/hlfct
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
+凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx
+凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
@@ -89,3 +90,5 @@ TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe
 
 🏀体育频道,#genre#
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
+足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
+足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
