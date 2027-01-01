@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2027-01-01 02:09:04,http://cdn5.163189.xyz/163189/rthk33
+2027-01-02 02:10:22,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -24,24 +24,25 @@ CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14
 CCTV-14,http://go.kdsvip.top/ysp/cctv14
 CCTV-15,http://go.kdsvip.top/ysp/cctv15
-CCTV-16,http://cdn5.163189.xyz/163189/cctv16-2
 CCTV-16,https://cdn.qd.je/163189.php?id=cctv16-2
 CCTV-16,https://cdn.qd.je/163189.php?id=cctv16-2
+CCTV-16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
+CCTV-16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
 CCTV-16,http://go.kdsvip.top/ysp/cctv16
 CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 CCTV-17,http://go.kdsvip.top/ysp/cctv17
 
 📡卫视频道,#genre#
+广东卫视,http://go.kdsvip.top/ysp/gdws
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视,http://go.kdsvip.top/ysp/zjws
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
 北京卫视,http://go.kdsvip.top/ysp/bjws
 湖北卫视,http://go.kdsvip.top/ysp/hubws
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws
 安徽卫视,http://go.kdsvip.top/ysp/ahws
 重庆卫视,http://go.kdsvip.top/ysp/cqws
+东方卫视,http://go.kdsvip.top/ysp/dfws
 东南卫视,http://go.kdsvip.top/ysp/dnws
 甘肃卫视,http://go.kdsvip.top/ysp/gsws
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
@@ -49,9 +50,9 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 广西卫视,http://go.kdsvip.top/ysp/gxws
 贵州卫视,http://go.kdsvip.top/ysp/gzws
 海南卫视,http://go.kdsvip.top/ysp/hainws
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 河北卫视,http://go.kdsvip.top/ysp/hbws
-河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
-河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 河南卫视,http://go.kdsvip.top/ysp/henws
 吉林卫视,http://go.kdsvip.top/ysp/jlws
 江苏卫视,http://go.kdsvip.top/ysp/jsws
@@ -59,8 +60,6 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 辽宁卫视,http://go.kdsvip.top/ysp/lnws
 内蒙古卫视,http://go.kdsvip.top/ysp/nmgws
 宁夏卫视,http://go.kdsvip.top/ysp/nxws
-宁夏卫视,http://www.ikerobot.com:1234/738910535
-宁夏卫视,http://www.ikerobot.com:1234/738910535
 青海卫视,http://go.kdsvip.top/ysp/qhws
 山东卫视,http://go.kdsvip.top/ysp/sdws
 山西卫视,http://go.kdsvip.top/ysp/sxiws
@@ -75,12 +74,17 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 ☘️上海频道,#genre#
 
 🌊港·澳·台,#genre#
+翡翠台,http://cdn10.123.rr.kg/163189/fct/
+翡翠台,http://cdn10.123.rr.kg/163189/fct/
 翡翠台,http://cdn5.163189.xyz/163189/hlfct
+翡翠台,https://10.fast.hidns.vip/163189/fct/
+翡翠台,https://10.fast.hidns.vip/163189/fct/
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
+凤凰中文,https://cdn.qd.je/163189.php?id=fhzw
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw
-凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
 凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx
+凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
@@ -98,5 +102,7 @@ TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe
 🏀体育频道,#genre#
 CCTV-5,http://go.kdsvip.top/ysp/cctv5
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
+广东体育,https://2.fast.hidns.vip/163189/gdty
+广东体育,https://2.fast.hidns.vip/163189/gdty
 足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
 足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
